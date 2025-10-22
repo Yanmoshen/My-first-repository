@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three.js FPS Shooter</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="game-container"></div>
+
+    <div id="overlay" class="visible">
+      <div class="overlay-content">
+        <h1>3D 第一人称射击</h1>
+        <p>点击下方按钮进入游戏。</p>
+        <ul>
+          <li>W / A / S / D：移动</li>
+          <li>鼠标移动：调整视角</li>
+          <li>鼠标左键：射击</li>
+          <li>R：装填弹药</li>
+        </ul>
+        <button id="startButton">开始游戏</button>
+      </div>
+    </div>
+
+    <div id="hud">
+      <div class="hud-item"><span>得分：</span><span id="score">0</span></div>
+      <div class="hud-item"><span>弹药：</span><span id="ammo">0 / 0</span></div>
+      <div class="hud-item"><span>血量：</span><span id="health">100</span></div>
+      <div class="hud-item"><span>时间：</span><span id="timer">00:00</span></div>
+    </div>
+
+    <div id="crosshair"></div>
+
+    <div id="notification" class="hidden"></div>
+
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>
